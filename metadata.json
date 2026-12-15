@@ -1,0 +1,6 @@
+{
+  "name": "رسا",
+  "description": "پیام‌رسان مدرن، امن و حرفه‌ای با گفت‌وگوی لحظه‌ای، گروه‌ها و کانال‌ها، تماس صوتی و تصویری و پشتیبانی کامل از زبان فارسی و راست‌چین",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

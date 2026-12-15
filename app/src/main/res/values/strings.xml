@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">رسا</string>
+    <string name="app_tagline">پیام‌رسان مدرن، امن و سریع فارسی</string>
+    <string name="welcome_cta_login">ورود به حساب</string>
+    <string name="welcome_cta_signup">ساخت حساب جدید</string>
+    <string name="tab_chats">گفتگوها</string>
+    <string name="tab_contacts">مخاطبان</string>
+    <string name="tab_calls">تماس‌ها</string>
+    <string name="tab_settings">تنظیمات</string>
+    <string name="tab_admin">مدیریت</string>
+    <string name="saved_messages">پیام‌های ذخیره‌شده</string>
+    <string name="offline_banner">اتصال اینترنت قطع است — پیام‌ها در صف ارسال قرار می‌گیرند</string>
+</resources>
